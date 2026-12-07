@@ -6,19 +6,97 @@
 
 
 body {
-  font-family: Arial, sans-serif;
+  font-family: "Geist Pixel", sans-serif;
+  background-color: white;
+  background-image: 
+    linear-gradient(to right, grey 2px, transparent 1px),
+    linear-gradient(to bottom, grey 2px, transparent 1px);
+  background-size: 40px 40px; /* size of each grid square */
   line-height: 1.6;
   padding-top: 60px;
   padding-bottom: 60px;
-  background-color: darkblue;
+  background-color: #f8f8f8;
+  background-position: center;
+}
+
+.block {
+  filter: drop-shadow(0px 30px 10px rgba(0, 0, 0, 0.1));
+  background-color: white;
+  position: absolute;
+  bottom: -10vh;
+  aspect-ratio: 1/1;
+  height: 25vw;
+  position: relative;
+  width: 50%;
+  margin: 0 auto;
+  border-radius: 0px;
+  border-color: darkblue;
+  border-width: 2px;
+  border-style: solid;
+}
+
+.smallblock {
+  filter: drop-shadow(0px 30px 10px rgba(0, 0, 0, 0.1));
+  background-color: white;
+  border-color: darkblue;
+  border-width: 2px;
+  border-style: solid;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  aspect-ratio: 1/1;
+  height: 15vw;
+  position: relative;
+  width: 35%;
+  margin: 0 auto;
+  margin-bottom: 20px;
+  padding: 10px;
+}
+
+.smallerblock {
+  filter: drop-shadow(0px 30px 10px rgba(0, 0, 0, 0.1));
+  background-color: white;
+  color: darkblue;
+  border-radius: 0px;
+  border-color: darkblue;
+  border-width: 2px;
+  border-style: solid;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  aspect-ratio: 1/1;
+  height: 10vw;
+  position: relative;
+  width: 25%;
+  margin: 0 auto;
+  margin-top: 100px;
+  margin-bottom: 20px;
+  padding: 10px;
+}
+
+.placard {
+  font-family: "Geist Pixel", sans-serif;
+  font-weight: 900;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.lowplacard {
+  font-family: "Geist Pixel", sans-serif;
+  font-weight: 400;
+  color: darkblue;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .face {
-  font-family: "Poppins", sans-serif;
+  font-family: "Geist Pixel", sans-serif;
   font-weight: 900;
-  font-style: italic;
-  min-height: 500px;
-  right: 100px;
+  min-height: 25vw;
   position: relative;
   display: flex;
   justify-content: center;
@@ -26,28 +104,81 @@ body {
 }
 
 .lowface {
-  font-family: "Poppins", sans-serif;
+  font-family: "Geist Pixel", sans-serif;
   font-weight: 400;
-  font-style: italic;
   position: relative;
-  top: -200px;
-  right: 100px;
+  top: -8vw;
 }
+
+.project {
+  filter: drop-shadow(0px 30px 10px rgba(0, 0, 0, 0.1));
+  width: 80%;
+  margin: 0 auto;
+  font-family: "Geist Pixel", sans-serif;
+  color: darkblue;
+  background-color: white;
+  border-radius: 5px;
+  border-color: darkblue;
+  border-width: 2px;
+  border-style: solid;
+  display: flex;
+  flex-direction: column;
+  font-weight: 400;
+  padding: 20px;
+  position: relative;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.mii-wave {
+  position: absolute;
+  bottom: 25vh;
+  right: 135vh;
+  width: 20%;
+  height: auto;
+}
+
+.mii-present {
+  position: absolute;
+  bottom: -5vh;
+  right: -10vh;
+  width: 20%;
+  height: auto;
+}
+
+.mii-down {
+  position: absolute;
+  bottom: 6vh;
+  right: 82.5vh;
+  width: 20%;
+  z-index: 0;
+  height: auto;
+}
+
+.mii-sit {
+  position: absolute;
+  transform: scaleX(-1);
+  bottom: 35vh;
+  right: 0vh;
+  width: 20%;
+  height: auto;
+}
+
 
 h1 {
   font-size: 6rem;
-  color: white;
+  color: darkblue;
   text-align: center;
 }
 
 .lowface p {
-  color: white;
+  color: darkblue;
   text-align: center;
   font-size: 2rem;
 }
 
 nav {
-  background: white;
+  background: darkblue;
   position: fixed;
   top: 0;
   left: 0;
@@ -56,6 +187,8 @@ nav {
   display: flex;
   align-items: center;
   justify-content: center;
+  border-bottom: 2px solid grey;
+  z-index: 1000;
 }
 
 nav ul {
@@ -72,31 +205,51 @@ nav li {
 }
 
 nav a {
-  color: black;
+  color: white;
+  font-family: "Geist Pixel", sans-serif;
+  font-weight: 900;
+  font-style: normal;
   text-decoration: none;
   font-weight: bold;
   padding: 8px 12px;
 }
 
 nav a:hover {
-  background: black;
-  color: white ;
+  background: white;
+  color: darkblue;
   border-radius: 5px;
 }
 
 footer {
-  background: rgba(0, 94, 174, 1);
+  background: darkblue;
   color: white;
   text-align: center;
-  padding: 20px;
   position: fixed;
   bottom: 0;
   left: 0;
   width: 100%;
+  padding: 10px;
+  font-size: 14px;
 }
 
+  .photo {
+  display: block;
+  margin: 0 auto;
+  width: 25%;
+  height: auto;
+  border: 2px darkblue solid;
+}
 
-  footer {
-    padding: 10px;
-    font-size: 14px;
-  }
+button {
+  font-family: "Geist Pixel", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+  font-size: 1rem;
+  background: darkblue;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin: 10px auto 15px;
+  cursor: pointer;
+  border-radius: 5px;
+}

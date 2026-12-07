@@ -3,8 +3,8 @@ const photo = document.getElementById("photo");
 const caption = document.getElementById("caption");
 
 //Store photos and captions in arrays for easy access
-const photos = ["family1.jpeg", "family2.jpeg", "family3.jpeg"];
-const captions = ["My family and I at my last high school track meet.", "My St. Bernard, Layla, and I.", 'My best friend and I "fighting" over a card game.'];
+const photos = ["family1.JPG", "family2.jpeg", "family3.JPG"];
+const captions = ["My family and I at my sister's wedding.", "My St. Bernard, Layla, and I.", 'My best friend and I recording a skit.'];
 let i = 0;
 
 //Change photo and caption based on the direction (previous or next) + fade in
